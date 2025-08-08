@@ -163,7 +163,7 @@ const Grid = () => {
   return (
     <div className="lg:p-4 ">
       <div className=" p-4 bg-indigo-100 rounded-lg mb-4">
-        <h1 className="text-2xl text-center font-bold mb-4">GraphCrawler</h1>
+        <h1 className="text-2xl text-center font-bold mb-4">Algo Traersal</h1>
         <div className="flex lg:flex-row flex-col justify-center items-center mb-4">
           <select
             value={Algo || ""}
@@ -223,7 +223,7 @@ const Grid = () => {
             path length : {pathLength}
           </button>
           <a
-            href="https://github.com/Addii155/GraphCrawler"
+            href="https://github.com/apoorvaa227/algo-traverse"
             target="_blank"
             className="  disabled:bg-gray-400  disabled:cursor-not-allowed inline-flex bg-gray-600 px-4 py-2 text-[15px] text-white items-center  rounded-md"
           >

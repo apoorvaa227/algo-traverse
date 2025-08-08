@@ -23,7 +23,7 @@ A React-based interactive visualization tool for pathfinding algorithms. This pr
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/algo-traverse.git
+   git clone https://github.com/apoorva/algo-traverse.git
    cd algo-traverse
    ```
 
@@ -38,7 +38,7 @@ A React-based interactive visualization tool for pathfinding algorithms. This pr
    ```
 
 4. **Open your browser**
-   Navigate to `http://localhost:5173` to see the application
+   Navigate to `http://localhost:5173/` to see the application
 
 ## 🛠️ Available Scripts
 
@@ -68,7 +68,7 @@ A React-based interactive visualization tool for pathfinding algorithms. This pr
 ## 📁 Project Structure
 
 ```
-GraphCrawler/
+algo-traverse/
 ├── public/                 # Static assets
 │   ├── favicon.ico.png    # App icon
 │   └── assets/            # Public images
@@ -160,8 +160,3 @@ This project is open source and available under the [MIT License](LICENSE).
 - Styled with Tailwind CSS for beautiful UI
 - Algorithms implemented for educational and visualization purposes
 
-## 📧 Contact
-
-Project Link: [https://github.com/addii155/GraphCrawler](https://github.com/addii155/GraphCrawler)
-
-Live Demo: [https://addii155.github.io/GraphCrawler](https://addii155.github.io/GraphCrawler)
